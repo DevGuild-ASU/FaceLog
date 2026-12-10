@@ -1,2 +1,6 @@
 opencv-contrib-python>=4.8,<5
-Pillow>=9.0
+PySide6>=6.7
+fastapi
+uvicorn
+python-multipart
+httpx

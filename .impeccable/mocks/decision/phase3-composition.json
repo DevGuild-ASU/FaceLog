@@ -1,0 +1,42 @@
+{
+  "title": "Choose the Class Register layout",
+  "question": "The blue Class Register direction is set. Which layout should guide phase 3? Please approve one composition, say what feels false to classroom attendance, or tell me what to revise.",
+  "options": [
+    {
+      "id": "register-original",
+      "label": "The Class Register",
+      "kicker": "APPROVED DIRECTION",
+      "thesis": "A familiar roll sheet turns each recognition into one legible mark.",
+      "palette": ["#123A56", "#D8E8EF", "#F2B544", "#F6F8F7"],
+      "materials": ["blue register stock", "ruled columns", "stamped amber checks"],
+      "viewport": "A crisp camera window shares the page with a class register; one narrow control rail holds the session actions.",
+      "risk": "The camera must remain large enough to anchor the live attendance work.",
+      "comp": ".impeccable/mocks/decision/class-register.png"
+    },
+    {
+      "id": "register-camera-first",
+      "label": "Camera first",
+      "kicker": "LIVE VIEW LEADS",
+      "thesis": "The camera takes the lead while the register stays aligned below.",
+      "palette": ["#123A56", "#D8E8EF", "#F2B544", "#F6F8F7"],
+      "materials": ["blue register stock", "ruled columns", "stamped amber checks"],
+      "viewport": "A broad camera window fills the upper left, compact session controls sit to its right, and the live roll runs beneath.",
+      "risk": "A tall camera region can leave less room for the roster on a small laptop.",
+      "comp": ".impeccable/mocks/class-register-camera-first.png"
+    },
+    {
+      "id": "register-ledger-first",
+      "label": "Register first",
+      "kicker": "ROLL CALL LEADS",
+      "thesis": "The roster owns the screen while the camera remains clearly in view.",
+      "palette": ["#123A56", "#D8E8EF", "#F2B544", "#F6F8F7"],
+      "materials": ["blue register stock", "ruled columns", "stamped amber checks"],
+      "viewport": "A shallow camera strip sits above a full-width ruled class register and a compact session header.",
+      "risk": "A short camera strip may make face capture harder to position.",
+      "comp": ".impeccable/mocks/class-register-roster-first.png"
+    }
+  ],
+  "buildPath": {"value": "comp", "toggle": true},
+  "canon": false,
+  "steer": false
+}

@@ -98,6 +98,8 @@ Each phase is one commit or pull request and leaves the app runnable.
 Done when: the current app runs and `git status` stays clean after registering a person.
 
 ### Phase 1: data and face layer
+**Status: done (2026-12-10).** Database migration, data-path override, person lifecycle, and face-model changes are covered by the database and face-manager tests.
+
 - `FACELOG_DATA_DIR` moves the database, images, exports and model for tests and demo mode. Defaults do not change.
 - Close connections, add the unique index and removed-person column.
 - Store local time everywhere. A one-time migration converts old UTC values, after copying `database.db` to a backup.
@@ -106,21 +108,29 @@ Done when: the current app runs and `git status` stays clean after registering a
 Done when: database tests pass and an existing database opens with its history intact.
 
 ### Phase 2: FastAPI backend
+**Status: done (2026-12-10).** The loopback API runs from `src` with `python -m backend.api`; its HTTP checks use a fake face manager and need no webcam. Phase 3 now launches it as a child of the PySide6 desktop app.
+
 - Add the routes and schemas above and move the attendance and CSV logic out of the UI.
 - Add `fastapi`, `uvicorn`, `python-multipart` and `httpx`.
 
 Done when: API tests pass without a webcam.
 
 ### Phase 3: PySide6 app with current features
+
+**Status: implementation complete (2026-12-10); end-to-end webcam verification remains pending.** The app opens with the synthetic preview when no camera is attached, keeps Register available before Attendance, and reports when the camera or local service is unavailable.
+
 - Sidebar layout; large video panel with a side panel for controls.
 - Register: capture progress bar and clear success or failure messages.
 - Attendance: session controls and the live list of people marked present.
-- Show clear states for no camera, backend unreachable and nobody registered.
-- Remove the Tkinter screens and `Pillow` once this matches today's behavior.
+- Show clear states for no camera, backend unreachable and nobody registered, with a direct Register action for an empty roster.
+- Remove the Tkinter screens and `Pillow`; the frontend uses Qt image types for its preview.
 
 Done when: register, take attendance and the CSV file work end to end.
 
 ### Phase 4: history and people
+
+**Status: implementation complete (2026-12-10).** History can review and export a selected session; People can search, rename, and remove with confirmation. Past attendance is retained on removal.
+
 - History: session table, attendance detail, export to a chosen file.
 - People: table with search, rename and remove.
 
