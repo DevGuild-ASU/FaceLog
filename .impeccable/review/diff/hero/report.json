@@ -1,0 +1,472 @@
+{
+  "tool": "comp-diff",
+  "version": 1,
+  "createdAt": "2026-12-10T14:02:08.599Z",
+  "label": "hero",
+  "comp": ".impeccable/mocks/class-register.png",
+  "build": ".impeccable\\review\\hero-repro.png",
+  "spec": ".impeccable/build/spec.json",
+  "compSize": "1586x992",
+  "buildSize": "1586x992",
+  "align": "top",
+  "overall": 0.7164,
+  "verdict": "drift",
+  "scores": {
+    "overall": 0.7164,
+    "structure": 0.7381,
+    "color": 0.9059,
+    "colorIntersection": 0.8179,
+    "paletteMatch": 0.9532,
+    "detail": 0.5064,
+    "detailRaw": 0.5273,
+    "detailAdded": 0.0417,
+    "bands": 0.7
+  },
+  "palette": {
+    "comp": [
+      {
+        "hex": "#083a5b",
+        "coverage": 0.5454
+      },
+      {
+        "hex": "#d9ddde",
+        "coverage": 0.2759
+      },
+      {
+        "hex": "#78797b",
+        "coverage": 0.1331
+      },
+      {
+        "hex": "#0b4454",
+        "coverage": 0.019
+      },
+      {
+        "hex": "#456d84",
+        "coverage": 0.0145
+      },
+      {
+        "hex": "#f8b147",
+        "coverage": 0.0121
+      }
+    ],
+    "build": [
+      {
+        "hex": "#083959",
+        "coverage": 0.5896
+      },
+      {
+        "hex": "#d8dbdb",
+        "coverage": 0.2457
+      },
+      {
+        "hex": "#787878",
+        "coverage": 0.1368
+      },
+      {
+        "hex": "#f8b848",
+        "coverage": 0.0147
+      },
+      {
+        "hex": "#084858",
+        "coverage": 0.0127
+      },
+      {
+        "hex": "#688898",
+        "coverage": 0.0006
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "window-titlebar",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.1,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.7685,
+        "structure": 0.9337,
+        "color": 0.6259,
+        "colorIntersection": 0.3931,
+        "paletteMatch": 0.7513,
+        "detail": 0.6608,
+        "detailRaw": 0.6921,
+        "detailAdded": 0.0625,
+        "bands": 0.8
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 8,
+          "w": 1586,
+          "h": 91
+        },
+        "build": {
+          "x": 0,
+          "y": 10,
+          "w": 1586,
+          "h": 89
+        }
+      }
+    },
+    {
+      "id": "sidebar",
+      "x": 0,
+      "y": 0.1,
+      "w": 0.2,
+      "h": 0.9,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8205,
+        "structure": 0.8575,
+        "color": 0.952,
+        "colorIntersection": 0.9144,
+        "paletteMatch": 0.9722,
+        "detail": 0.5777,
+        "detailRaw": 0.6298,
+        "detailAdded": 0.1042,
+        "bands": 0.92
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 317,
+          "h": 893
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 317,
+          "h": 893
+        }
+      }
+    },
+    {
+      "id": "sidebar-brand",
+      "x": 0,
+      "y": 0.1,
+      "w": 0.2,
+      "h": 0.1,
+      "kind": "text",
+      "score": {
+        "overall": 0.7651,
+        "structure": 0.7694,
+        "color": 0.9187,
+        "colorIntersection": 0.8475,
+        "paletteMatch": 0.957,
+        "detail": 0.5328,
+        "detailRaw": 0.538,
+        "detailAdded": 0.0104,
+        "bands": 0.7083
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 18,
+          "y": 0,
+          "w": 299,
+          "h": 99
+        },
+        "build": {
+          "x": 23,
+          "y": 0,
+          "w": 294,
+          "h": 99
+        }
+      }
+    },
+    {
+      "id": "register-nav",
+      "x": 0,
+      "y": 0.2,
+      "w": 0.2,
+      "h": 0.1,
+      "kind": "control",
+      "score": {
+        "overall": 0.7024,
+        "structure": 0.7886,
+        "color": 0.8221,
+        "colorIntersection": 0.6258,
+        "paletteMatch": 0.9278,
+        "detail": 0.2989,
+        "detailRaw": 0.3667,
+        "detailAdded": 0.1354,
+        "bands": 0.14
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 225,
+          "h": 100
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 225,
+          "h": 100
+        }
+      }
+    },
+    {
+      "id": "attendance-nav",
+      "x": 0,
+      "y": 0.2,
+      "w": 0.2,
+      "h": 0.2,
+      "kind": "control",
+      "score": {
+        "overall": 0.7563,
+        "structure": 0.7945,
+        "color": 0.9028,
+        "colorIntersection": 0.8026,
+        "paletteMatch": 0.9568,
+        "detail": 0.414,
+        "detailRaw": 0.5129,
+        "detailAdded": 0.1979,
+        "bands": 0.3571
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 6,
+          "y": 0,
+          "w": 311,
+          "h": 199
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 317,
+          "h": 199
+        }
+      }
+    },
+    {
+      "id": "camera-preview",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.5,
+      "h": 0.9,
+      "kind": "image",
+      "score": {
+        "overall": 0.7685,
+        "structure": 0.8433,
+        "color": 0.9446,
+        "colorIntersection": 0.8855,
+        "paletteMatch": 0.9764,
+        "detail": 0.6575,
+        "detailRaw": 0.6835,
+        "detailAdded": 0.0521,
+        "bands": 0.8
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 793,
+          "h": 893
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 793,
+          "h": 893
+        }
+      }
+    },
+    {
+      "id": "camera-caption",
+      "x": 0.1,
+      "y": 0.8,
+      "w": 0.5,
+      "h": 0.2,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.7899,
+        "structure": 0.8109,
+        "color": 0.9452,
+        "colorIntersection": 0.888,
+        "paletteMatch": 0.976,
+        "detail": 0.5307,
+        "detailRaw": 0.5307,
+        "detailAdded": 0,
+        "bands": 0.9143
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 51,
+          "y": 0,
+          "w": 742,
+          "h": 198
+        },
+        "build": {
+          "x": 50,
+          "y": 0,
+          "w": 743,
+          "h": 198
+        }
+      }
+    },
+    {
+      "id": "session-status",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.4,
+      "h": 0.1,
+      "kind": "control",
+      "score": {
+        "overall": 0.742,
+        "structure": 0.7671,
+        "color": 0.788,
+        "colorIntersection": 0.5256,
+        "paletteMatch": 0.9293,
+        "detail": 0.6048,
+        "detailRaw": 0.6621,
+        "detailAdded": 0.1146,
+        "bands": 0.5667
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 90,
+          "y": 0,
+          "w": 544,
+          "h": 99
+        },
+        "build": {
+          "x": 95,
+          "y": 0,
+          "w": 539,
+          "h": 99
+        }
+      }
+    },
+    {
+      "id": "stop-session",
+      "x": 0.8,
+      "y": 0.1,
+      "w": 0.2,
+      "h": 0.1,
+      "kind": "control",
+      "score": {
+        "overall": 0.6798,
+        "structure": 0.6455,
+        "color": 0.7411,
+        "colorIntersection": 0.3473,
+        "paletteMatch": 0.9531,
+        "detail": 0.6499,
+        "detailRaw": 0.7281,
+        "detailAdded": 0.1563,
+        "bands": 0.9538
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 309,
+          "h": 99
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 309,
+          "h": 99
+        }
+      }
+    },
+    {
+      "id": "roster-header-band",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.5,
+      "h": 0.2,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.7548,
+        "structure": 0.7613,
+        "color": 0.8076,
+        "colorIntersection": 0.579,
+        "paletteMatch": 0.9306,
+        "detail": 0.6027,
+        "detailRaw": 0.6027,
+        "detailAdded": 0,
+        "bands": 0.9053
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 90,
+          "y": 0,
+          "w": 703,
+          "h": 199
+        },
+        "build": {
+          "x": 95,
+          "y": 0,
+          "w": 698,
+          "h": 199
+        }
+      }
+    },
+    {
+      "id": "roster-body",
+      "x": 0.5,
+      "y": 0.2,
+      "w": 0.5,
+      "h": 0.8,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.6445,
+        "structure": 0.5116,
+        "color": 0.905,
+        "colorIntersection": 0.8156,
+        "paletteMatch": 0.9532,
+        "detail": 0.3566,
+        "detailRaw": 0.3566,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 786,
+          "h": 769
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 785,
+          "h": 768
+        }
+      }
+    }
+  ],
+  "files": {
+    "sideBySide": "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/side-by-side.png",
+    "heatmap": "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/heatmap.png",
+    "regionFiles": [
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/window-titlebar.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/sidebar.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/sidebar-brand.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/register-nav.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/attendance-nav.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/camera-preview.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/camera-caption.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/session-status.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/stop-session.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/roster-header-band.png",
+      "C:/Users/User/Code/GitHub/FaceLog/.impeccable/review/diff/hero/regions/roster-body.png"
+    ]
+  }
+}
