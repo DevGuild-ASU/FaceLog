@@ -22,7 +22,7 @@ ENV/
 # Generated folders and model
 images/
 exports/
-models/face_model.yml
+src/models/face_model.yml
 
 # OS junk
 .DS_Store
