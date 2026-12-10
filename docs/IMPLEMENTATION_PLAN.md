@@ -88,6 +88,9 @@ The backend keeps writing `exports/session_<id>.csv` as people are marked, as it
 Each phase is one commit or pull request and leaves the app runnable.
 
 ### Phase 0: safe baseline
+
+**Status: done (2026-12-10).** Checked on Python 3.14.6 with OpenCV 4.14.0 and PySide6 6.12.1; the webcam run was confirmed by hand.
+
 - Fix `.gitignore` and the OpenCV pin.
 - Create `.venv`; confirm that the dependencies, including PySide6, install on Python 3.14.
 - Run the current app once with a webcam to have something to compare against.
